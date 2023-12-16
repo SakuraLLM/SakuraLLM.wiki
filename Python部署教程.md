@@ -34,6 +34,8 @@ Linux用户请参考手动安装一章自行配置。
 
 ## 手动安装
 
+### Transformers AutoGPTQ后端
+
 1. 安装 Python。要求安装 Python3.10 或以上版本，推荐 Python3.10。
 
 2. 安装 torch。打开终端，输入指令`nvcc -V` ，并查看此处release后面显示的版本。
@@ -78,6 +80,24 @@ Linux用户请参考手动安装一章自行配置。
     ```bash
     pip3 install transformers==4.33.2 sentencepiece xformers
     ```
+
+### llama-cpp-python后端
+
+1. 安装 Python。要求安装 Python3.10 或以上版本，推荐 Python3.10。
+
+2. 安装 `llama-cpp-python`库。
+
+```bash
+python -m pip install llama-cpp-python --prefer-binary --extra-index-url=https://jllllll.github.io/llama-cpp-python-cuBLAS-wheels/AVX2/cu117
+```
+
+指令中的`AVX2`和`cu117`需要根据自己的硬件情况进行调整。CPU支持到AVX、AVX2或AVX512的，可以将`AVX2`分别替换成`AVX`、`AVX2`或`AVX512`。不存在CUDA运行环境(纯CPU)、存在CUDA运行环境11.7、11.8、12.1、12.2的，可以将`cu117`分别替换成`CPU`、`cu117`、`cu118`、`cu121`或`cu122`。
+
+例如，电脑的CPU支持AVX2，且存在12.1版本的CUDA环境，应使用如下指令进行安装：
+
+```bash
+python -m pip install llama-cpp-python --prefer-binary --extra-index-url=https://jllllll.github.io/llama-cpp-python-cuBLAS-wheels/AVX2/cu121
+```
 
 ## 模型下载：
 |   版本  | 全量模型 | 8-bit量化 | 4-bit量化 | 3-bit量化 | GGUF | AWQ
@@ -187,11 +207,9 @@ Linux用户请参考手动安装一章自行配置。
     git clone https://github.com/SakuraLLM/Sakura-13B-Galgame
     ```
     
-    克隆后，使用`git checkout dev_server`切换到api后端的分支。
-    
 2. 安装所需的环境（Windows）：先按照上文《安装环境（Windows）》安装完成后，执行下面的命令：
    
-    ```jsx
+    ```bash
     pip install scipy numpy fastapi[all] hypercorn coloredlogs dacite asyncio sse-starlette
     ```
     
