@@ -1,5 +1,9 @@
 # Sakura模型部署教程
 
+如果你对LLM很熟悉，可以直接下载模型，并使用各种工具自行进行推理。
+
+如果你不熟悉如何部署LLM，可以查看以下教程：
+
 - [python部署教程](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/Python%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
 - [llama.cpp一键包部署教程](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/llama.cpp%E4%B8%80%E9%94%AE%E5%8C%85%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
 - [autodl租显卡部署教程](https://books.fishhawk.top/forum/65719bf16843e12bd3a4dc98)
