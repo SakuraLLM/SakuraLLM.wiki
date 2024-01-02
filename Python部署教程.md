@@ -12,23 +12,15 @@ Sakura模型要求GPU至少有12G显存，显存不够的话可以尝试使用ll
 
 Linux用户请参考手动安装一章自行配置。
 
+## 打包好的免Python环境的Sakura API程序包
 
+1. 在[releases](https://github.com/SakuraLLM/Sakura-13B-Galgame/releases/latest)页面根据你的CUDA版本下载对应的压缩包（记得是分卷压缩的两个文件.001和.002）并解压缩到文件夹。
 
-## 打包好的Windows环境包
+2. 解压缩后，你现在应该有一个叫做 `sakura.exe` 的程序和一个文件夹。这个`sakura.exe`程序的使用与`server.py`基本相同。假设要使用`llama-cpp-python`后端加载一个模型并启动Sakura API，只需要将`server.py`的指令中的`python server.py`改成`./server.py`即可，如下面所示：
 
-1. 下载压缩包 `sakura.tar.gz` 并解压缩到文件夹，链接如下，根据自己的网络环境选择其一下载即可：
-    - [Google Drive](https://drive.google.com/file/d/1hxn8ECwvSF73crLTNeYRjNCSbEwqvMcs/view?usp=sharing)
-    - [OneDrive(CN)](https://acgg-my.sharepoint.cn/:u:/g/personal/yukinon_srpr_cc/Ea4oE9XBvthAtyRfYn_JbuMB1CImDYOHcl77ryk_rXZIUw?e=rF8Jdx)，密码：sakura
-    
-2. 解压缩后，你现在应该有一个叫做 `sakura` 的文件夹，里面有一个 `python.exe` 文件。现在你可以用 Python/Anaconda 两种方式使用 Sakura 环境：
-    - **Python**：直接使用里面的`python.exe`来运行 Python 脚本。注意使用的时候，不要用默认的 `python` 命令，而要使用绝对路径或相对路径指向下载的 `python.exe`。 例如：
-      
-        ```python
-        python xxx.py				# 错误，使用的是系统的python解释器
-        sakura/python.exe xxx.py	# 正确，使用的是下载的Sakura的python解释器
-        ```
-        
-    - **Anaconda**：将解压缩的文件夹 `sakura` 放到 Anaconda 的 `envs` 目录下，运行`conda activate sakura`来应用环境。
+```bash
+./server.exe --model_name_or_path sakura-13b-lnovel-v0.9.0pre2-Q4_K_M.gguf --trust_remote_code --no-auth --log info --model_version 0.9 --llama_cpp --use_gpu
+```
 
 
 
