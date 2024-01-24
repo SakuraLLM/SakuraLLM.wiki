@@ -88,7 +88,7 @@
 
 ### 10. 现在我们执行第二个格子。但在执行之前，我们需要先进行一点配置。
 
-下图中框起来的两行就是我们需要配置的两行。第一行是第0步时我们拿到的token，填到双引号之间。第二行是模型的名字，推荐使用`sakura-13b-lnovel-v0.9.0pre3-Q6_K`。当然这一项有很多选择，可以是`sakura-13b-lnovel-v0.9-Q4KM_awq4bit`, `sakura-13b-lnovel-v0.9-Q5_K_M`(更快，但效果可能稍差，但差得并不多)，也可以是`sakura-13b-lnovel-v0.9-Q8_0`(更慢，但效果可能稍好，但实测差不多)。
+下图中框起来的两行就是我们需要配置的两行。第一行是第0步时我们拿到的token，填到双引号之间。第二行是模型的名字，推荐使用`sakura-13b-lnovel-v0.9b-Q6_K`。当然这一项有很多选择，可以是`sakura-13b-lnovel-v0.9b-Q4KM_awq4bit`, `sakura-13b-lnovel-v0.9b-Q5_K_M`(更快，但效果可能稍差，但差得并不多)，也可以是`sakura-13b-lnovel-v0.9b-Q8_0`(更慢，但效果可能稍好，但实测差不多)。
 
 ![image](https://github.com/SakuraLLM/Sakura-13B-Galgame/assets/56287117/43c942fc-a139-4e0c-9d11-ec25d51623e9)
 
