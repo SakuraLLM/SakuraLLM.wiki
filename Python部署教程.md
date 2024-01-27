@@ -16,7 +16,7 @@ Linux用户请参考手动安装一章自行配置。
 
 1. 在[releases](https://github.com/SakuraLLM/Sakura-13B-Galgame/releases/latest)页面根据你的CUDA版本下载对应的压缩包（记得是分卷压缩的两个文件.001和.002）并解压缩到文件夹。
 
-2. 解压缩后，你现在应该有一个叫做 `sakura.exe` 的程序和一个文件夹。这个`sakura.exe`程序的使用与`server.py`基本相同。假设要使用`llama-cpp-python`后端加载一个模型并启动Sakura API，只需要将`server.py`的指令中的`python server.py`改成`./server.py`即可，如下面所示：
+2. 解压缩后，你现在应该有一个叫做 `sakura.exe` 的程序和一个文件夹。这个`sakura.exe`程序的使用与`server.py`基本相同。假设要使用`llama-cpp-python`后端加载一个模型并启动Sakura API，只需要将`server.py`的指令中的`python server.py`改成`./server.exe`即可，如下面所示：
 
 ```bash
 ./server.exe --model_name_or_path sakura-13b-lnovel-v0.9.0pre2-Q4_K_M.gguf --trust_remote_code --no-auth --log info --model_version 0.9 --llama_cpp --use_gpu
