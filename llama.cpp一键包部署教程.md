@@ -26,32 +26,28 @@ Sakura模型提供了多个量化等级的模型文件。总的来说量化等�
 
 ## 开始部署llama.cpp server
 
-1. 点击[Sakura启动器v0.0.1](https://books.fishhawk.top/files-extra/sakura-launcher.v0.0.1.zip)下载启动器压缩包，解压下载的压缩包到文件夹。解压完之后会有个叫做sakura-launcher.v0.0.1的文件夹，里面有个叫做llama的文件夹和一些启动脚本。
+1. 从这个[下载链接](https://1drv.ms/f/s!AjPIUNMWbIi0gU_eT41gJ6RAayk0)处根据你的部署方式选择一个压缩包下载：
 
-2. 打开[llama.cpp发布页](https://github.com/ggerganov/llama.cpp/releases/latest)，根据你的部署方式，下载需要的压缩包，全部都解压到llama文件夹。部署方式如下，选择一种：
+  - **NVIDIA显卡部署**：
+    - 先试试`sakura-launcher-cublas12-b1954.zip`
+    - 如果CUDA版本不支持，就换`sakura-launcher-cublas11-b1954.zip`，或者更新显卡驱动。
 
-  - **NVIDIA显卡部署**：下载下面两个文件（安装了CUDA的可以不下载cudart）：
-    - `cudart-llama-bin-win-cu12.2.0-x64.zip`
-    - `llama-bxxxx-bin-win-cublas-cu12.2.0-x64.zip`
-
-    其中bxxxx是版本号，如b1644。如果你的显卡不支持cu12，就换cu11的那两个，或者更新显卡驱动。
   - **CPU部署**：查看你的CPU支持的指令集（查看方式参考附录），根据指令集支持情况在下面三个中选择一个下载：
-    - `llama-bxxxx-bin-win-avx2-x64.zip`
-    - `llama-bxxxx-bin-win-avx512-x64.zip`
-    - `llama-bxxxx-bin-win-avx-x64.zip`
+    - `sakura-launcher-avx-b1954.zip`
+    - `sakura-launcher-avx2-b1954.zip`
+    - `sakura-launcher-avx512-b1954.zip`
 
-    其中bxxxx是版本号，如b1644。
+    当然也可以选择都试一遍。
 
-3. 完成后llama下面会有一个叫做server的可执行文件。
+2. 解压下载的压缩包到文件夹。解压完之后会有个sakura-launcher开头的文件夹，里面有个叫做llama的文件夹和一些启动脚本。
 
-4. 下载模型
+3. 下载模型
 
-|   版本  | GGUF |
-|:-------:|:-------:|
-| 20231026-v0.8 | 🤗 [Sakura-13B-LNovel-v0_8-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.8-GGUF/tree/main) |
-| 20240111-v0.9 | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF/tree/main) |
+|   版本  | GGUF | 镜像网站(如左侧一列的无法访问/下载)
+|:-------:|:-------:|:-------:|
+| 20240111-v0.9 | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF/tree/main) | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://hf-mirror.com/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF/tree/main) 
 
-从表格中选择一个版本打开链接，里面后缀名是gguf的就是模型文件。例如`sakura-13b-lnovel-v0.8-Q4_K_M.gguf`，就是4bit量化模型。下载完后放在sakura-launcher文件夹里面。你也可以下载多个模型文件，启动脚本可以输入数字选择启动哪个。**不要修改模型名字。**
+从表格中选择一个版本打开链接，里面后缀名是gguf的就是模型文件。例如`sakura-13b-lnovel-v0.9b-Q4_K_M.gguf`，就是4bit量化模型。下载完后放在sakura-launcher文件夹里面。你也可以下载多个模型文件，启动脚本可以输入数字选择启动哪个。**不要修改模型名字。**
 
 5. 双击对应的脚本启动服务器。CPU部署请双击`启动Sakura服务器-CPU.bat`，NVIDIA显卡部署请双击`启动Sakura服务器-N卡.bat`。
 
