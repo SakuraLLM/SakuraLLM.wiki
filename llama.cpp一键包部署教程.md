@@ -49,7 +49,7 @@ Sakura模型提供了多个量化等级的模型文件。总的来说量化等�
 |   版本  | GGUF |
 |:-------:|:-------:|
 | 20231026-v0.8 | 🤗 [Sakura-13B-LNovel-v0_8-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.8-GGUF/tree/main) |
-| 20231125-v0.9.0pre2 | 🤗 [Sakura-13B-LNovel-v0.9.0pre2-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.9.0pre2-GGUF/tree/main) |
+| 20240111-v0.9 | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF/tree/main) |
 
 从表格中选择一个版本打开链接，里面后缀名是gguf的就是模型文件。例如`sakura-13b-lnovel-v0.8-Q4_K_M.gguf`，就是4bit量化模型。下载完后放在sakura-launcher文件夹里面。你也可以下载多个模型文件，启动脚本可以输入数字选择启动哪个。**不要修改模型名字。**
 
