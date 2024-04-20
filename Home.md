@@ -14,7 +14,7 @@
 
 注：**如果你并不具备一定的python和debug的能力，请一定不要用text-generation-webui部署模型！**
 
-注2：理论上我们对任何人均推荐llama.cpp一键包的方式部署模型。如果你对LLM与python非常熟悉，可以自行解决可能出现的一系列问题，也可以尝试使用python部署：
+注2：理论上我们对任何人均推荐llama.cpp一键包的方式部署模型。如果你对LLM与python非常熟悉且能够自行解决可能出现的一系列问题，也可以尝试使用python部署：
 
 - [python部署教程(有一定使用门槛, debug方便)](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/Python%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
 
