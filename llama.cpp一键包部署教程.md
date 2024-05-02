@@ -43,9 +43,13 @@ Sakura模型提供了多个量化等级的模型文件。总的来说量化等�
 
 3. 下载模型
 
-|   版本  | GGUF | 镜像网站(如左侧一列的无法访问/下载)
+|   发布时间-底模-参数量-版本  | GGUF量化模型 | 镜像网站(如左侧一列的无法访问/下载)
 |:-------:|:-------:|:-------:|
-| 20240111-v0.9 | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF/tree/main) | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://hf-mirror.com/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF/tree/main) 
+| 20240111-Qwen-14B-v0.9 | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://huggingface.co/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF) | 🤗 [Sakura-13B-LNovel-v0.9b-GGUF](https://hf-mirror.com/SakuraLLM/Sakura-13B-LNovel-v0.9b-GGUF) |
+| 20240116-Qwen-7B-v0.9 | 🤗 [Sakura-7B-LNovel-v0.9-GGUF](https://huggingface.co/SakuraLLM/Sakura-7B-LNovel-v0.9-GGUF) | 🤗 [Sakura-7B-LNovel-v0.9-GGUF](https://hf-mirror.com/SakuraLLM/Sakura-7B-LNovel-v0.9-GGUF) |
+| 20240213-Qwen1.5-14B-v0.9 | 🤗 [Sakura-14B-Qwen2beta-v0.9-GGUF](https://huggingface.co/SakuraLLM/Sakura-14B-Qwen2beta-v0.9-GGUF) | 🤗 [Sakura-14B-Qwen2beta-v0.9-GGUF](https://hf-mirror.com/SakuraLLM/Sakura-14B-Qwen2beta-v0.9-GGUF) |
+| 20240214-Qwen1.5-1.8B-v0.9.1 | 🤗 [Sakura-1B8-Qwen2beta-v0.9.1](https://huggingface.co/SakuraLLM/Sakura-1B8-Qwen2beta-v0.9.1-GGUF) | 🤗 [Sakura-1B8-Qwen2beta-v0.9.1](https://hf-mirror.com/SakuraLLM/Sakura-1B8-Qwen2beta-v0.9.1-GGUF) |
+| 20240303-Qwen1.5-14B-v0.10pre0 | 🤗 [Sakura-14B-Qwen2beta-v0.10pre0-GGUF](https://huggingface.co/SakuraLLM/Sakura-14B-Qwen2beta-v0.10pre0-GGUF) | 🤗 [Sakura-14B-Qwen2beta-v0.10pre0-GGUF](https://hf-mirror.com/SakuraLLM/Sakura-14B-Qwen2beta-v0.10pre0-GGUF) |
 
 从表格中选择一个版本打开链接，里面后缀名是gguf的就是模型文件。例如`sakura-13b-lnovel-v0.9b-Q4_K_M.gguf`，就是4bit量化模型。下载完后放在sakura-launcher文件夹里面。你也可以下载多个模型文件，启动脚本可以输入数字选择启动哪个。**不要修改模型名字。**
 
