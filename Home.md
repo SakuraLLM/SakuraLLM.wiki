@@ -6,11 +6,11 @@
 
 如果你不熟悉如何部署LLM，可以查看以下教程：
 
-- [llama.cpp一键包部署教程(最简单)](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/llama.cpp%E4%B8%80%E9%94%AE%E5%8C%85%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
+- [llama.cpp一键包部署教程(最简单)](https://books.fishhawk.top/forum/656d60530286f15e3384fcf8)
 
 - [autodl租显卡部署教程(花钱租好显卡)](https://books.fishhawk.top/forum/65719bf16843e12bd3a4dc98)
 
-- [白嫖Kaggle平台部署教程(不要钱也不要卡)](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/%E7%99%BD%E5%AB%96Kaggle%E5%B9%B3%E5%8F%B0%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
+- [白嫖Kaggle平台部署教程(不要钱也不要卡)](https://books.fishhawk.top/forum/6630f091c92d3f7ad7f50f23)
 
 注：**如果你并不具备一定的python和debug的能力，请一定不要用text-generation-webui部署模型！**
 
