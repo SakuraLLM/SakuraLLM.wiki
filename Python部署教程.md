@@ -90,6 +90,28 @@ python -m pip install llama-cpp-python --prefer-binary --extra-index-url=https:/
 ```bash
 python -m pip install llama-cpp-python --prefer-binary --extra-index-url=https://jllllll.github.io/llama-cpp-python-cuBLAS-wheels/AVX2/cu121
 ```
+**常见问题**
+
+llama 模式启动后提示不支持 qwen2，报错为：unknown model architecture: 'qwen2'
+
+相关 issue: [#92](https://github.com/SakuraLLM/SakuraLLM/issues/92) [#71](https://github.com/SakuraLLM/SakuraLLM/issues/71)
+
+原因：旧版本 llama_cpp_python 不支持 qwen2，需要更新。
+
+```shell
+# 卸载原有旧版本 llama-cpp-python
+pip uninstall llama-cpp-python
+
+# 安装新版，cuda-version 为 cu121、cu122、cu123、cu124，python 版本仅支持 3.10、3.11、3.12
+pip install llama-cpp-python
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/
+
+#假设为 cuda 12.1
+pip install llama-cpp-python
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu121
+```
+
+
 
 ## 模型下载：
 |   发布时间-底模-参数量-版本  | Transformers模型 | GGUF量化模型 | GPTQ 8bit量化 | GPTQ 4bit量化 | GPTQ 3bit量化 | AWQ量化
