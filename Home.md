@@ -10,8 +10,6 @@
 
 - [autodl租显卡部署教程(花钱租好显卡)](https://books.fishhawk.top/forum/65719bf16843e12bd3a4dc98)
 
-- [白嫖Kaggle平台部署教程(不要钱也不要卡)](https://books.fishhawk.top/forum/6630f091c92d3f7ad7f50f23)
-
 注：**如果你并不具备一定的python和debug的能力，请一定不要用text-generation-webui部署模型！**
 
 注2：理论上我们对任何人均推荐llama.cpp一键包的方式部署模型。如果你对LLM与python非常熟悉且能够自行解决可能出现的一系列问题，也可以尝试使用python部署：
