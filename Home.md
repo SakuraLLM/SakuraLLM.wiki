@@ -36,3 +36,7 @@
 - [manga-image-translator](https://github.com/zyddnys/manga-image-translator)：用于翻译漫画
 
 - [BallonsTranslator](https://github.com/dmMaze/BallonsTranslator)：用于翻译漫画
+
+## 其他
+
+-  [KeywordGacha](https://github.com/neavo/KeywordGacha) ：NER 工具（可以理解为抓专有名词工具），用于自动化生成专名表。
