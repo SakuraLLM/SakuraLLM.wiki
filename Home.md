@@ -15,7 +15,7 @@
 
 注2：理论上我们对任何人均推荐llama.cpp（包括一键包、Linux下自行编译）的方式（也即上面的Sakura启动器GUI和SakuraLLMServer）部署模型。如果你对LLM与python非常熟悉且能够自行解决可能出现的一系列问题，也可以尝试使用python部署：
 
-- [python部署教程(有一定使用门槛, debug方便)](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/Python%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
+- [python部署教程(有一定使用门槛, debug方便, 但目前outdated)](https://github.com/SakuraLLM/Sakura-13B-Galgame/wiki/Python%E9%83%A8%E7%BD%B2%E6%95%99%E7%A8%8B)
 
 ## 使用
 
