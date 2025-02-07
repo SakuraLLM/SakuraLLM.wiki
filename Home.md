@@ -7,7 +7,7 @@
 如果你不熟悉如何部署LLM，可以查看以下教程：
 - [Sakura 启动器 GUI](https://books.fishhawk.top/forum/656d60530286f15e3384fcf8)：最简单，图形界面设置，机翻站使用推荐。维护：[@PiDanShouRouZhouXD](https://github.com/PiDanShouRouZhouXD)
 
-- [SakuraLLMServer](https://github.com/neavo/SakuraLLMServer): 优化过的参数，一键启动。维护：[@neavo](https://github.com/neavo) 
+- [neavo/OneClickLLAMA](https://github.com/neavo/OneClickLLAMA): 优化过的参数，一键启动。维护：[@neavo](https://github.com/neavo) 
 
 - [autodl租显卡部署教程(花钱租好显卡，独享的moment)](https://books.fishhawk.top/forum/65719bf16843e12bd3a4dc98)
 
